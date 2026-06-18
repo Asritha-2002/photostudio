@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio – Our Lens</title>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<section class="portfolio-section" id="portfolio" aria-labelledby="portfolio-heading">
+
+  <!-- Background -->
+  <div class="portfolio-bg">
+    <div class="portfolio-grid"></div>
+    <div class="portfolio-orb portfolio-orb-right"></div>
+    <div class="portfolio-orb portfolio-orb-left"></div>
+    <div class="portfolio-particles" id="portfolioParticles"></div>
+  </div>
+
+  <div class="portfolio-container">
+
+    <!-- Header -->
+    <div class="portfolio-header">
+      <div class="portfolio-badge">
+        <i data-lucide="camera"></i>
+        <span>Our Portfolio</span>
+      </div>
+      <h2 id="portfolio-heading">
+        Stories Told Through<br>
+        <span class="gradient-text italic font-display">Our Lens</span>
+      </h2>
+      <p>Each image is a chapter, each album a complete story. Browse our curated collection of unforgettable moments.</p>
+    </div>
+
+    <!-- Filters -->
+    <div class="portfolio-filters">
+      <button class="filter-btn active" data-filter="All">All</button>
+      <button class="filter-btn" data-filter="Weddings">Weddings</button>
+      <button class="filter-btn" data-filter="Pre-Wedding">Pre-Wedding</button>
+      <button class="filter-btn" data-filter="Events">Events</button>
+      <button class="filter-btn" data-filter="Portraits">Portraits</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="portfolio-gallery" id="portfolioGallery">
+
+      <!-- 1 large -->
+      <div class="portfolio-item large" data-category="Weddings"
+           data-src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1200&q=90&fit=crop"
+           data-label="Sacred Vows" data-cat="Weddings">
+        <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=600&q=85&fit=crop" alt="Bride in white dress during wedding ceremony" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Weddings</span>
+            <h3>Sacred Vows</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="portfolio-item" data-category="Weddings"
+           data-src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900&q=90&fit=crop"
+           data-label="Elegant Decor" data-cat="Weddings">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=500&q=85&fit=crop" alt="Wedding reception decoration and event setup" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Weddings</span>
+            <h3>Elegant Decor</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="portfolio-item" data-category="Pre-Wedding"
+           data-src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=900&q=90&fit=crop"
+           data-label="Golden Hour" data-cat="Pre-Wedding">
+        <img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=500&q=85&fit=crop" alt="Romantic couple pre-wedding shoot at sunset" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Pre-Wedding</span>
+            <h3>Golden Hour</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 large -->
+      <div class="portfolio-item large" data-category="Events"
+           data-src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=90&fit=crop"
+           data-label="Corporate Excellence" data-cat="Events">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=85&fit=crop" alt="Corporate event photography at conference" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Events</span>
+            <h3>Corporate Excellence</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="portfolio-item" data-category="Portraits"
+           data-src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=900&q=90&fit=crop"
+           data-label="Bridal Portrait" data-cat="Portraits">
+        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=500&q=85&fit=crop" alt="Beautiful bride portrait photography" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Portraits</span>
+            <h3>Bridal Portrait</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="portfolio-item" data-category="Weddings"
+           data-src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=900&q=90&fit=crop"
+           data-label="Floral Dreams" data-cat="Weddings">
+        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=500&q=85&fit=crop" alt="Wedding floral arrangement detail" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Weddings</span>
+            <h3>Floral Dreams</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="portfolio-item" data-category="Pre-Wedding"
+           data-src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?w=900&q=90&fit=crop"
+           data-label="Love in Bloom" data-cat="Pre-Wedding">
+        <img src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?w=500&q=85&fit=crop" alt="Couple engagement photography in garden" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Pre-Wedding</span>
+            <h3>Love in Bloom</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="portfolio-item" data-category="Portraits"
+           data-src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?w=900&q=90&fit=crop"
+           data-label="Artistic Vision" data-cat="Portraits">
+        <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?w=500&q=85&fit=crop" alt="Fashion portrait with dramatic lighting" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Portraits</span>
+            <h3>Artistic Vision</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="portfolio-item" data-category="Pre-Wedding"
+           data-src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=900&q=90&fit=crop"
+           data-label="Forever Begins" data-cat="Pre-Wedding">
+        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=500&q=85&fit=crop" alt="Engagement session outdoors" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Pre-Wedding</span>
+            <h3>Forever Begins</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10 -->
+      <div class="portfolio-item" data-category="Events"
+           data-src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=900&q=90&fit=crop"
+           data-label="Joyful Moments" data-cat="Events">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500&q=85&fit=crop" alt="Birthday celebration event photography" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Events</span>
+            <h3>Joyful Moments</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 11 -->
+      <div class="portfolio-item" data-category="Portraits"
+           data-src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=900&q=90&fit=crop"
+           data-label="Behind the Lens" data-cat="Portraits">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=500&q=85&fit=crop" alt="Behind the scenes photography session" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Portraits</span>
+            <h3>Behind the Lens</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 12 -->
+      <div class="portfolio-item" data-category="Events"
+           data-src="https://images.unsplash.com/photo-1460978812857-470ed1c77af0?w=900&q=90&fit=crop"
+           data-label="Professional Moments" data-cat="Events">
+        <img src="https://images.unsplash.com/photo-1460978812857-470ed1c77af0?w=500&q=85&fit=crop" alt="Corporate conference professional event" loading="lazy" />
+        <div class="portfolio-overlay">
+          <div class="zoom-btn"><i data-lucide="zoom-in"></i></div>
+          <div class="portfolio-info">
+            <span class="cat-tag">Events</span>
+            <h3>Professional Moments</h3>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /gallery -->
+
+    <!-- CTA -->
+    <div class="portfolio-cta">
+      <a href="#contact" class="cta-btn">
+        <i data-lucide="heart"></i>
+        Book Your Session
+        <i data-lucide="chevron-right"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="portfolioLightbox">
+  <div class="lightbox-glow"></div>
+  <button class="lightbox-close" id="closeLightbox" aria-label="Close">
+    <i data-lucide="x"></i>
+  </button>
+  <div class="lightbox-inner" id="lightboxInner">
+    <img id="lightboxImage" src="" alt="" />
+    <div class="lightbox-caption">
+      <h3 id="lightboxLabel"></h3>
+      <p id="lightboxCat"></p>
+    </div>
+  </div>
+</div>
+
+<script src="portfolio.js"></script>
+</body>
+</html>

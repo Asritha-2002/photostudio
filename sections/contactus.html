@@ -1,0 +1,234 @@
+<section id="contact" class="contact-section">
+
+  <!-- Background -->
+  <div class="contact-bg">
+  <div class="mesh-pattern"></div>
+  <div class="contour-pattern"></div>
+  <div class="dot-accent"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+</div>
+
+  <div class="contact-container">
+
+    <!-- Header -->
+    <div class="contact-header fade-up">
+      <div class="contact-badge">
+        Get in Touch
+      </div>
+
+      <h2 class="contact-title">
+        Let's Create Something
+        <span>Beautiful</span>
+      </h2>
+
+      <p class="contact-subtitle">
+        Ready to book your session or have questions?
+        We'd love to hear from you.
+      </p>
+    </div>
+
+    <!-- Main Grid -->
+    <div class="contact-grid">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-info fade-left">
+
+        <!-- Address -->
+        <div class="info-card">
+          <div class="info-icon">
+            <i data-lucide="map-pin"></i>
+          </div>
+
+          <div>
+            <h4>Studio Address</h4>
+            <p>123 Creative Lane, SoHo, New York, NY 10012</p>
+          </div>
+        </div>
+
+        <!-- Phone -->
+        <div class="info-card">
+          <div class="info-icon">
+            <i data-lucide="phone"></i>
+          </div>
+
+          <div>
+            <h4>Phone</h4>
+            <p>+1 (555) 012-3456</p>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="info-card">
+          <div class="info-icon">
+            <i data-lucide="mail"></i>
+          </div>
+
+          <div>
+            <h4>Email</h4>
+            <p>hello@lensflowstudio.com</p>
+          </div>
+        </div>
+
+        <!-- Working Hours -->
+        <div class="info-card">
+          <div class="info-icon">
+            <i data-lucide="clock"></i>
+          </div>
+
+          <div>
+            <h4>Working Hours</h4>
+            <p>Mon — Sat: 9:00 AM – 7:00 PM</p>
+          </div>
+        </div>
+
+        <!-- Studio Image -->
+        <div class="studio-image">
+          <img
+            src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=700&q=90&fit=crop"
+            alt="Photography Studio"
+          />
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="contact-form-wrapper fade-right">
+
+        <!-- SUCCESS MESSAGE -->
+        <div id="successMessage" class="success-box hidden-form">
+
+          <div class="success-icon">
+            ✓
+          </div>
+
+          <h3>Inquiry Submitted!</h3>
+
+          <p>
+            Our team will review your inquiry and
+            get back to you within 24 hours.
+          </p>
+
+          <button type="button" onclick="resetContactForm()">
+            Submit another inquiry
+          </button>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+        <form id="contactForm" class="contact-form">
+
+          <!-- Top Blue Accent -->
+          <div class="form-accent"></div>
+
+          <!-- Name + Email -->
+          <div class="form-row">
+
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+
+              <input
+                type="text"
+                id="fullName"
+                placeholder="John Doe"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email *</label>
+
+              <input
+                type="email"
+                id="email"
+                placeholder="john@example.com"
+                required
+              />
+            </div>
+
+          </div>
+
+          <!-- Phone + Service -->
+          <div class="form-row">
+
+            <div class="form-group">
+              <label for="phone">Phone</label>
+
+              <input
+                type="text"
+                id="phone"
+                placeholder="+1 (555) 000-0000"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service *</label>
+
+              <select id="service" required>
+                <option value="">Select a service</option>
+                <option value="wedding">Wedding Photography</option>
+                <option value="prewedding">Pre-Wedding Photography</option>
+                <option value="engagement">Engagement Photography</option>
+                <option value="birthday">Birthday Events</option>
+                <option value="corporate">Corporate Events</option>
+                <option value="videography">Event Videography</option>
+                <option value="album">Album Design & Editing</option>
+              </select>
+            </div>
+
+          </div>
+
+          <!-- Event Date -->
+          <div class="form-group">
+            <label for="eventDate">Event Date</label>
+
+            <input
+              type="date"
+              id="eventDate"
+            />
+          </div>
+
+          <!-- Message -->
+          <div class="form-group">
+
+            <label for="message">
+              Your Vision *
+            </label>
+
+            <textarea
+              id="message"
+              rows="5"
+              required
+              placeholder="Share details about your event, location preferences, special requirements..."
+            ></textarea>
+
+          </div>
+
+          <!-- Submit Button -->
+          <button
+            type="submit"
+            id="submitBtn"
+            class="submit-btn"
+          >
+
+            <span id="btnText">
+              <i data-lucide="send"></i>
+              Send Inquiry
+            </span>
+
+            <span id="btnLoader" class="hidden-form">
+              <span class="loader"></span>
+              Sending...
+            </span>
+
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

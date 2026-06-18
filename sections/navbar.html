@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- ═══════════════════════════════════════════════
+     navbar.html  —  LensFlow Studio Navbar
+     Drop this inside #navbar-container OR
+     paste directly at top of <body>
+═══════════════════════════════════════════════ -->
+
+<nav
+  id="main-nav"
+  role="navigation"
+  aria-label="Main navigation"
+  class="fixed top-0 left-0 right-0 z-50 transition-all duration-500"
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+
+      <!-- ── LOGO ──────────────────────────────── -->
+      <a href="#hero" onclick="scrollToSection(event,'#hero')" class="flex items-center gap-3 group">
+        <!-- Camera icon -->
+        <div class="w-10 h-10 rounded-xl gradient-blue flex items-center justify-center shadow-[0_4px_20px_rgba(29,111,216,0.4)]">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-white" fill="none"
+               viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M3 9a2 2 0 0 1 2-2h.93a2 2 0 0 0 1.664-.89l.812-1.22A2 2 0 0 1 10.07 4h3.86a2 2 0 0 1 1.664.89l.812 1.22A2 2 0 0 0 18.07 7H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"/>
+            <circle cx="12" cy="13" r="3"/>
+          </svg>
+        </div>
+
+        <div>
+          <span id="logo-title" class="font-heading text-xl font-bold tracking-tight transition-colors text-white">
+            LensFlow
+          </span>
+          <span id="logo-dot" class="font-heading font-bold text-2xl transition-colors text-blue-300">.</span>
+          <p id="logo-sub" class="text-[9px] uppercase tracking-[0.25em] -mt-1 transition-colors text-white/50">
+            Studio
+          </p>
+        </div>
+      </a>
+
+      <!-- ── DESKTOP NAV LINKS ──────────────────── -->
+      <div class="hidden lg:flex items-center gap-1">
+        <a href="#hero"         onclick="scrollToSection(event,'#hero')"         class="nav-link px-4 py-2 text-sm font-body font-medium transition-colors relative group text-white/80 hover:text-white">Home         <span class="nav-underline absolute bottom-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-5 h-0.5 bg-blue-400 rounded-full transition-all duration-300"></span></a>
+        <a href="#about"        onclick="scrollToSection(event,'#about')"        class="nav-link px-4 py-2 text-sm font-body font-medium transition-colors relative group text-white/80 hover:text-white">About        <span class="nav-underline absolute bottom-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-5 h-0.5 bg-blue-400 rounded-full transition-all duration-300"></span></a>
+        <a href="#services"     onclick="scrollToSection(event,'#services')"     class="nav-link px-4 py-2 text-sm font-body font-medium transition-colors relative group text-white/80 hover:text-white">Services     <span class="nav-underline absolute bottom-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-5 h-0.5 bg-blue-400 rounded-full transition-all duration-300"></span></a>
+        <a href="#portfolio"    onclick="scrollToSection(event,'#portfolio')"    class="nav-link px-4 py-2 text-sm font-body font-medium transition-colors relative group text-white/80 hover:text-white">Portfolio    <span class="nav-underline absolute bottom-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-5 h-0.5 bg-blue-400 rounded-full transition-all duration-300"></span></a>
+        <a href="#platform"     onclick="scrollToSection(event,'#platform')"     class="nav-link px-4 py-2 text-sm font-body font-medium transition-colors relative group text-white/80 hover:text-white">Platform     <span class="nav-underline absolute bottom-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-5 h-0.5 bg-blue-400 rounded-full transition-all duration-300"></span></a>
+        <a href="#testimonials" onclick="scrollToSection(event,'#testimonials')" class="nav-link px-4 py-2 text-sm font-body font-medium transition-colors relative group text-white/80 hover:text-white">Testimonials <span class="nav-underline absolute bottom-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-5 h-0.5 bg-blue-400 rounded-full transition-all duration-300"></span></a>
+        <a href="#contact"      onclick="scrollToSection(event,'#contact')"      class="nav-link px-4 py-2 text-sm font-body font-medium transition-colors relative group text-white/80 hover:text-white">Contact      <span class="nav-underline absolute bottom-0 left-1/2 -translate-x-1/2 w-0 group-hover:w-5 h-0.5 bg-blue-400 rounded-full transition-all duration-300"></span></a>
+
+        <!-- Book Now CTA -->
+        <a href="#contact" onclick="scrollToSection(event,'#contact')"
+           class="ml-4 px-6 py-2.5 gradient-blue text-white text-sm font-semibold rounded-full
+                  shadow-[0_4px_20px_rgba(29,111,216,0.35)]
+                  hover:shadow-[0_4px_30px_rgba(29,111,216,0.55)]
+                  hover:scale-105 transition-all duration-300">
+          Book Now
+        </a>
+      </div>
+
+      <!-- ── HAMBURGER (mobile) ─────────────────── -->
+      <button
+        id="hamburger-btn"
+        onclick="toggleMobileMenu()"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        class="lg:hidden p-2 transition-colors text-white/80 hover:text-white"
+      >
+        <!-- Hamburger icon -->
+        <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none"
+             viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <!-- Close icon (hidden by default) -->
+        <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hidden" fill="none"
+             viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- ── MOBILE MENU ────────────────────────────── -->
+  <div
+    id="mobile-menu"
+    class="mobile-menu lg:hidden bg-white/98 backdrop-blur-xl border-t border-blue-100 shadow-xl"
+  >
+    <div class="px-4 py-6 space-y-1">
+      <a href="#hero"         onclick="scrollToSection(event,'#hero')"         class="block px-4 py-3 text-base font-body text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors">Home</a>
+      <a href="#about"        onclick="scrollToSection(event,'#about')"        class="block px-4 py-3 text-base font-body text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors">About</a>
+      <a href="#services"     onclick="scrollToSection(event,'#services')"     class="block px-4 py-3 text-base font-body text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors">Services</a>
+      <a href="#portfolio"    onclick="scrollToSection(event,'#portfolio')"    class="block px-4 py-3 text-base font-body text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors">Portfolio</a>
+      <a href="#platform"     onclick="scrollToSection(event,'#platform')"     class="block px-4 py-3 text-base font-body text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors">Platform</a>
+      <a href="#testimonials" onclick="scrollToSection(event,'#testimonials')" class="block px-4 py-3 text-base font-body text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors">Testimonials</a>
+      <a href="#contact"      onclick="scrollToSection(event,'#contact')"      class="block px-4 py-3 text-base font-body text-slate-700 hover:text-blue-600 hover:bg-blue-50 rounded-xl transition-colors">Contact</a>
+
+      <a href="#contact" onclick="scrollToSection(event,'#contact')"
+         class="block mt-4 px-4 py-3 gradient-blue text-white text-center text-base font-semibold rounded-full shadow-lg">
+        Book Now
+      </a>
+    </div>
+  </div>
+</nav>
+
+<script>
+/* ── Navbar scroll behaviour ───────────────────── */
+(function () {
+  const nav        = document.getElementById("main-nav");
+  const logoTitle  = document.getElementById("logo-title");
+  const logoDot    = document.getElementById("logo-dot");
+  const logoSub    = document.getElementById("logo-sub");
+  const hamburger  = document.getElementById("hamburger-btn");
+  const navLinks   = document.querySelectorAll(".nav-link");
+
+  function applyScrolled(scrolled) {
+    if (scrolled) {
+      // scrolled state
+      nav.classList.add(
+        "bg-white/95", "backdrop-blur-xl",
+        "shadow-[0_4px_30px_rgba(29,111,216,0.12)]",
+        "border-b", "border-blue-100"
+      );
+      nav.classList.remove("bg-transparent");
+
+      logoTitle.classList.replace("text-white",    "text-slate-800");
+      logoDot.classList.replace("text-blue-300",   "text-blue-600");
+      logoSub.classList.replace("text-white/50",   "text-slate-400");
+      hamburger.classList.replace("text-white/80", "text-slate-700");
+
+      navLinks.forEach(a => {
+        a.classList.replace("text-white/80", "text-slate-600");
+        a.classList.replace("hover:text-white", "hover:text-blue-600");
+        // update underline colour
+        a.querySelectorAll(".nav-underline").forEach(u => {
+          u.classList.replace("bg-blue-400", "bg-blue-500");
+        });
+      });
+
+    } else {
+      // transparent state
+      nav.classList.remove(
+        "bg-white/95", "backdrop-blur-xl",
+        "shadow-[0_4px_30px_rgba(29,111,216,0.12)]",
+        "border-b", "border-blue-100"
+      );
+      nav.classList.add("bg-transparent");
+
+      logoTitle.classList.replace("text-slate-800", "text-white");
+      logoDot.classList.replace("text-blue-600",    "text-blue-300");
+      logoSub.classList.replace("text-slate-400",   "text-white/50");
+      hamburger.classList.replace("text-slate-700", "text-white/80");
+
+      navLinks.forEach(a => {
+        a.classList.replace("text-slate-600",     "text-white/80");
+        a.classList.replace("hover:text-blue-600","hover:text-white");
+        a.querySelectorAll(".nav-underline").forEach(u => {
+          u.classList.replace("bg-blue-500", "bg-blue-400");
+        });
+      });
+    }
+  }
+
+  window.addEventListener("scroll", () => {
+    applyScrolled(window.scrollY > 80);
+  });
+
+  // Initial state
+  applyScrolled(window.scrollY > 80);
+})();
+
+/* ── Mobile menu toggle ────────────────────────── */
+function toggleMobileMenu() {
+  const menu      = document.getElementById("mobile-menu");
+  const iconMenu  = document.getElementById("icon-menu");
+  const iconClose = document.getElementById("icon-close");
+  const btn       = document.getElementById("hamburger-btn");
+  const isOpen    = menu.classList.contains("open");
+
+  menu.classList.toggle("open", !isOpen);
+  iconMenu.classList.toggle("hidden",  !isOpen);
+  iconClose.classList.toggle("hidden",  isOpen);
+  btn.setAttribute("aria-expanded", String(!isOpen));
+}
+
+/* ── Smooth scroll ─────────────────────────────── */
+function scrollToSection(e, href) {
+  e.preventDefault();
+  // close mobile menu if open
+  const menu = document.getElementById("mobile-menu");
+  if (menu.classList.contains("open")) toggleMobileMenu();
+
+  const el = document.querySelector(href);
+  if (el) el.scrollIntoView({ behavior: "smooth" });
+}
+</script>
+</body>
+</html>

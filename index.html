@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LensFlow Studio | Professional Photography & Event Management Services</title>
+  <meta name="description" content="LensFlow Studio offers premium photography and event management services including wedding photography, pre-wedding shoots, corporate events, videography, and album design. Book your perfect moments today." />
+  <meta name="keywords" content="photography, wedding photography, event management, pre-wedding photography, engagement photography, corporate events, birthday events, event videography, album design, photo editing, professional photographer" />
+  <meta name="author" content="LensFlow Studio" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://lensflowstudio.com/" />
+    <link rel="stylesheet" href="./css/styles.css">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lensflowstudio.com/" />
+  <meta property="og:title" content="LensFlow Studio | Professional Photography & Event Management" />
+  <meta property="og:description" content="Capture your most cherished moments with LensFlow Studio. Premium photography, videography, and event management services for weddings, corporate events, and more." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&h=630&fit=crop" />
+  <meta property="og:site_name" content="LensFlow Studio" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LensFlow Studio | Professional Photography & Event Management" />
+  <meta name="twitter:description" content="Capture your most cherished moments with LensFlow Studio. Premium photography, videography, and event management services." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&h=630&fit=crop" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "LensFlow Studio",
+    "description": "Professional photography and event management services",
+    "url": "https://lensflowstudio.com",
+    "telephone": "+1-555-0123",
+    "email": "hello@lensflowstudio.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "addressCountry": "US"
+    },
+    "serviceType": ["Wedding Photography", "Event Photography", "Corporate Photography", "Videography", "Album Design"],
+    "priceRange": "$$$",
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1200",
+    "sameAs": [
+      "https://instagram.com/lensflowstudio",
+      "https://facebook.com/lensflowstudio"
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📷%3C/text%3E%3C/svg%3E" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: 'hsl(214, 90%, 45%)',
+              foreground: '#ffffff',
+            },
+            accent: {
+              DEFAULT: 'hsl(214, 80%, 55%)',
+            },
+          },
+          fontFamily: {
+            heading: ['Playfair Display', 'Georgia', 'serif'],
+            body:    ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Cormorant Garamond', 'Georgia', 'serif'],
+          },
+          backgroundImage: {
+            'gradient-blue':      'linear-gradient(135deg, #1d6fd8, #0ea5e9)',
+            'gradient-blue-deep': 'linear-gradient(135deg, #0f3a7a, #1d6fd8, #0ea5e9)',
+          },
+          keyframes: {
+            drift: {
+              '0%, 100%': { transform: 'translate(0, 0) rotate(0deg)' },
+              '25%':       { transform: 'translate(20px, -15px) rotate(5deg)' },
+              '50%':       { transform: 'translate(-10px, -25px) rotate(-3deg)' },
+              '75%':       { transform: 'translate(-20px, 10px) rotate(8deg)' },
+            },
+            floatUp: {
+              '0%':   { transform: 'translateY(0) scale(1)', opacity: '0.5' },
+              '100%': { transform: 'translateY(-100vh) scale(0.3)', opacity: '0' },
+            },
+            'pulse-ring': {
+              '0%':   { transform: 'scale(0.8)', opacity: '0.8' },
+              '100%': { transform: 'scale(2.5)', opacity: '0' },
+            },
+            shimmer: {
+              '0%':   { transform: 'translateX(-100%)' },
+              '100%': { transform: 'translateX(200%)' },
+            },
+          },
+          animation: {
+            'drift':      'drift 8s ease-in-out infinite',
+            'drift-slow': 'drift 14s ease-in-out infinite reverse',
+            'drift-med':  'drift 10s ease-in-out infinite 2s',
+            'float-up':   'floatUp 6s linear infinite',
+            'pulse-ring': 'pulse-ring 1.5s ease-out infinite',
+            'shimmer':    'shimmer 2s linear infinite',
+          },
+        },
+      },
+    }
+  </script>
+
+  <style>
+    /* Gradient text utility */
+    .gradient-text {
+      background: linear-gradient(135deg, #1d6fd8, #0ea5e9, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .gradient-blue {
+      background: linear-gradient(135deg, #1d6fd8, #0ea5e9);
+    }
+    .gradient-blue-deep {
+      background: linear-gradient(135deg, #0f3a7a, #1d6fd8, #0ea5e9);
+    }
+    /* Glass morphism */
+    .glass {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+    .glass-dark {
+      background: rgba(15, 30, 65, 0.85);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    /* Section backgrounds */
+    .section-light { background: linear-gradient(180deg, #f0f7ff 0%, #ffffff 100%); }
+    .section-blue  { background: linear-gradient(135deg, #0f3a7a 0%, #1d6fd8 50%, #0ea5e9 100%); }
+
+    /* Mobile menu slide animation */
+    .mobile-menu {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, opacity 0.3s ease;
+      opacity: 0;
+      background-color: white;
+    }
+    .mobile-menu.open {
+      max-height: 600px;
+      opacity: 1;
+    }
+    .hero-particle {
+    position: absolute;
+    bottom: 0;
+    border-radius: 9999px;
+    background: rgba(255,255,255,0.3);
+
+    animation-name: floatParticle;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes floatParticle {
+
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.6;
+    }
+
+    100% {
+        transform: translateY(-900px);
+        opacity: 0;
+    }
+}
+
+/* ==========================================
+   FLOATING IMAGE CARDS
+========================================== */
+
+@keyframes floatCard {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.animate-float-card {
+    animation: floatCard 6s ease-in-out infinite;
+}
+
+@keyframes floatCardReverse {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+.animate-float-card-reverse {
+    animation: floatCardReverse 7s ease-in-out infinite;
+}
+
+  </style>
+</head>
+<body class="bg-[#f0f7ff] font-body">
+
+  <!-- Navbar -->
+  <div id="navbar-container"></div>
+
+  <!-- Main Sections (placeholders — replace with your actual section files) -->
+  <main class="min-h-screen">
+    <section id="hero"><!-- HeroSection goes here --></section>
+    <section id="about"></section>
+    <section id="services"><!-- ServicesSection goes here --></section>
+    <section id="portfolio"><!-- PortfolioSection goes here --></section>
+    <section id="why-choose-us"></section>
+    <section id="platform"><!-- PlatformFeatures goes here --></section>
+    <section id="testimonials"><!-- TestimonialsSection goes here --></section>
+    <section id="contact"></section>
+    <section id="footer"></section>
+  </main>
+
+  <!-- Navbar component -->
+  <script src="js/navbar.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+<script src="./js/hero.js"></script>
+<script src="./js/about.js"></script>
+<script src="./js/services.js"></script>
+<script src="./js/why-choose-us.js"></script>
+<script src="./js/platform.js"></script>
+<script src="./js/testimonials.js"></script>
+<script src="./js/contactus.js"></script>
+<script src="./js/footer.js"></script>
+<script>
+async function loadSection(id, file){
+
+    const response = await fetch(file);
+
+    const html = await response.text();
+
+    document.getElementById(id).innerHTML = html;
+}
+
+document.addEventListener("DOMContentLoaded", async () => {
+
+    await loadSection("hero", "./sections/hero.html");
+    await loadSection("about", "./sections/about.html");
+    await loadSection("services", "./sections/services.html");
+    await loadSection("why-choose-us", "./sections/why-choose-us.html");
+    await loadSection("platform", "./sections/platform.html");
+    
+
+    await loadSection("portfolio", "./sections/portfolio.html");
+    await loadSection("testimonials", "./sections/testimonials.html");
+    await loadSection("contact", "./sections/contactus.html");
+if (typeof initContact === "function") initContact();
+    await loadSection("footer","./sections/footer.html")
+
+// ✅ NOW DOM EXISTS → SAFE
+if (typeof initTestimonials === "function") {
+  initTestimonials();
+}
+
+    // INIT ALL AFTER HTML LOADS
+    if (typeof initHero === "function") initHero();
+    if (typeof initWhyChooseUs === "function") initWhyChooseUs();
+    if (typeof initializePortfolio === "function") initializePortfolio();
+
+    // 🔥 IMPORTANT FIX
+    if (typeof initPlatform === "function") initPlatform();
+
+    if (window.lucide) lucide.createIcons();
+});
+</script>
+<script src="./js/portfolio.js"></script>
+
+<script>
+async function loadPortfolio() {
+
+    const response = await fetch("./sections/portfolio.html");
+    const html = await response.text();
+
+    document.getElementById("portfolio").innerHTML = html;
+
+    initializePortfolio();
+
+    if(window.lucide){
+        lucide.createIcons();
+    }
+}
+
+document.addEventListener("DOMContentLoaded", loadPortfolio);
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    initHero();
+
+    if(window.lucide){
+        lucide.createIcons();
+    }
+});
+</script>
+<script src="./js/why-choose-us.js"></script>
+
+
+
+
+</body>
+</html>
