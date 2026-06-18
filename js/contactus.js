@@ -5,7 +5,7 @@ function initContact() {
   const btnText = document.getElementById("btnText");
   const btnLoader = document.getElementById("btnLoader");
 
-  const WHATSAPP_NUMBER = "918106035962";
+  const WHATSAPP_NUMBER = "916305531544";
 
   function buildWhatsAppMessage() {
     const fullName = document.getElementById("fullName").value.trim();
